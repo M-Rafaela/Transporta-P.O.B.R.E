@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="shortcut icon" href="img/logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="css/Estilo.css">
+    <script src="js/Action.js" defer></script>
+
+</head>
+<body>
+<table class="tabela_box">
+      <tr>
+        <td class="article_ar">
+        <img src="img/logo.jpg" alt="Logo da Impresa"> <h1>Transporta P.O.B.R.E</h1>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="td">
+  <header>
+  <nav>
+      <br>
+      <div class="navbar" id="nav">
+        <a href="Index.html" target="_blank" class="active">Home</a>
+        <br><br>
+        <a href="HorarioCircular.html" target="_blank">Horário de Circulação</a>
+        <br><br>
+        <a href="" target="_blank">Cadastro</a>
+          <br><br>
+          <a href="SobreNos.html" target="_blank">Sobre nós</a>
+          <br><br>
+      </div>    
+  </nav>
+    </td>
+  </tr>
+  <tr>
+    <td class="td">
+        <h2 class="h2">Cadastro</h2>
+        <h4>Fique por dentro de tudo. Cadastre-se! </h4>
+        <form id="formulario"> <br>
+        <label>Nome</label>
+        <input type="text" name="nome" id="nome"/><br><br>
+        <label>Email</label>
+        <input type="email" name="email" id="email"/><br><br>
+        <label>Telefone</label>
+        <input type="text" name="telefone" id="telefone"><br><br>
+        <label>Idade</label>
+        <input type="number" name="idade" id="idade"><br>
+        <p>Gênero</p>
+        <input type="radio" id="masculino" name="gen" value="Masculino">
+        <label for="masculino">Masculino</label><br>
+        <input type="radio" id="feminino" name="gen" value="Feminino">
+        <label for="feminino">Feminino</label><br>
+        <input type="radio" id="outro" name="gen" value="Outro">
+        <label for="outro">Outro</label><br>
+        <input type="radio" id="pref" name="gen" value="pref">
+        <label for="outro">Prefiro não informar</label><br><br>
+
+         <button type="button" onclick="validarFormulario()">Enviar</button>
+        <div id="mensagem"></div>
+    </form>
+      </td>
+    </tr>
+    <tr>
+      <td class="tdd">
+          <footer class="footer_box">
+            <!--rodapé(favor colocar os ícones para cada informação)-->
+          <h4><strong>Central de Ajuda</strong></h4> 
+          <h5>transportapobre@gmail.com</p> <!--email-->
+          <h5>(14) 9918-2684</h5>  <!-- telefone  -->
+          <h5>R. Osvaldo Cruz, 63 - Centro, Lins - SP, 16400-060</h5> <!--localização-->
+    
+          <h4>Desenvolvido por</h4>
+          <p>Maria Rafaela Alves Cena da Silva e Kaoru Nishimoto.</p>
+          <p>2025</p>
+          <h4>Design por</h4>
+          <p>Gilson Bernardo Filho e Maria Luiza Silvana de França.</p>
+            <p>2025</p>
+          </footer>
+      </td>
+    </tr>
+</table>
+</body>
+</html>

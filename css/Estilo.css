@@ -1,0 +1,195 @@
+:root{
+    --color_01: #00bd00;
+    --color_02: #5a5a99;
+    --color_03: #ffffff;
+    --color_04: #000000;
+    --color_05: #393963;
+    --color_06: #48d348;
+}
+
+@font-face{
+  font-family: 'open sans';
+  src: url("../font/OpenSans.ttf");
+}
+
+body{
+    background-image: url("../img/fundo_onibus-jpg.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: 'open sans';
+}
+
+img{
+    height: 200px;
+}
+
+.tabela_box{
+    margin: auto;
+    width: 600px;
+    border-collapse: collapse;
+    background-color: var(--color_03);
+    box-shadow: 10px 10px 20px var(--color_04);
+}
+
+table p, h4, h5, h3{
+    color: var(--color_03);
+}
+
+.table_hor{
+    margin: auto;
+    width: 600px;
+    border-collapse: collapse;
+    background-color: var(--color_03);
+    box-shadow: 10px 10px 20px var(--color_04);
+}
+
+.table_hor td{
+    text-align: center;
+    border: 1px solid var(--color_04);
+    background-color: var(--color_03);
+    transition: background-color 0.3s ease;
+}
+
+.table_hor td:hover{
+    background-color: var(--color_06);
+}
+
+label{
+    color: var(--color_03);
+}
+
+.td{
+    background-color: var(--color_02);
+}
+
+.ttd{
+    background-color: var(--color_02);
+}
+
+.td option{
+    padding: 10px;
+    text-decoration: none;
+    display: block;
+    background-color: var(--color_01);
+    font-weight: bold;
+}
+
+th{
+    background-color: var(--color_06);
+    color: var(--color_03);
+}
+
+.th_box{
+    border: none;
+}
+
+.h2{
+    text-align: center;
+    border-top: 8px solid var(--color_01);
+    background-color: var(--color_06);
+    right: 100px;
+    color: var(--color_03);
+}
+
+.h3_la{
+    height: 30px;
+    text-align: center;
+    border-top: 8px solid var(--color_01);
+    background-color: var(--color_06);
+    color: var(--color_03);
+    right: 800px;
+}
+
+.h_lu{
+    width: 200px;
+    border-top: 8px solid var(--color_01);
+    background-color: var(--color_06);
+    height: 35px;
+
+}
+
+.td img{
+    width: 1140px;
+    height: 300px;
+    border: 8px solid var(--color_01);
+}
+
+.onibus{
+    width: 700px;
+    height: 300px;
+    border-top: 8px solid var(--color_01);
+    border-right: 8px solid var(--color_01);
+    border-left: 8px solid var(--color_01);
+    border-bottom: 8px solid var(--color_01);
+}
+
+.tdd{
+    background-color: var(--color_05);
+    text-align: center;
+}
+
+th td{
+    text-align: center;
+    border: 1px solid var(--color_04);
+    padding: 12px 15px;
+}
+
+.article_box{
+    padding: 2px;
+    background-color: var(--color_03);
+}
+
+.article_box h1{
+    text-align: center;
+    padding: 10px;
+    position: absolute;
+    top: 80px;
+    right: 500px;
+}
+
+.article_box img{
+    width: 400px;
+    height: 200px;
+}
+
+.article_ar h1{
+    text-align: center;
+    padding: 10px;
+    position: absolute;
+    top: 60px;
+    right: 450px;
+}
+
+.article_ar img{
+    width: 200px;
+    height: 200px;
+}
+
+.navbar{
+  list-style: none;
+  border-top: 8px solid var(--color_06);
+  background-color: var(--color_01);
+  display: flex;
+  margin-right: 50px;
+}
+
+.navbar a{
+  display: block;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 18px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.navbar a:hover{
+  background-color: var(--color_06);
+}
+
+#footer_box{
+    border-top: 8px solid var(--color_01);
+    background-color: var(--color_02);
+    text-align: center;
+    height: 50px;
+}
